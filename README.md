@@ -48,6 +48,33 @@ See full version history on
 
 To browse the API documentation, click [here](https://nicks.guru/commons/commons-chart-starter/apidocs).
 
+### Usage Examples
+
+Copy-paste-ready boilerplate for the classes of this module, one page per class (docs mirror the package structure).
+
+#### `guru.nicks.commons.chart.domain`
+
+| Class | Purpose |
+|---|---|
+| [CountByDate](docs/guru/nicks/commons/chart/domain/CountByDate.md) | One data point: a count for a (possibly week/month/year-truncated) date |
+| [CountByDateChartRequest](docs/guru/nicks/commons/chart/domain/CountByDateChartRequest.md) | Validated request record for PNG chart generation: data, scale, dimensions, locale, titles |
+| [DateScale](docs/guru/nicks/commons/chart/domain/DateScale.md) | Day/week/month/quarter/year grouping: truncates dates and accumulates JFreeChart time series |
+
+#### `guru.nicks.commons.chart.impl`
+
+| Class | Purpose |
+|---|---|
+| [ArrowNumberAxis](docs/guru/nicks/commons/chart/impl/ArrowNumberAxis.md) | `NumberAxis` with an arrow at the end of the axis line |
+| [ArrowRotatedDateAxis](docs/guru/nicks/commons/chart/impl/ArrowRotatedDateAxis.md) | Rotated date axis with arrow and optional right-aligned axis label |
+| [ChartServiceImpl](docs/guru/nicks/commons/chart/impl/ChartServiceImpl.md) | Default `ChartService`: renders count-by-date PNG bar + trend-line charts (JFreeChart) |
+| [RotatedDateAxis](docs/guru/nicks/commons/chart/impl/RotatedDateAxis.md) | `DateAxis` with rotated tick labels, optionally only for dates present in the dataset |
+
+#### `guru.nicks.commons.chart.service`
+
+| Class | Purpose |
+|---|---|
+| [ChartService](docs/guru/nicks/commons/chart/service/ChartService.md) | Chart API: `generateCountByDatePngChart(...)` plus overridable colors, fonts, and renderers |
+
 ## AI Tip
 
 Grab a 10% discount on **GLM Coding Plan**.
